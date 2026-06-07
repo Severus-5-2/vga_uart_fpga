@@ -1,0 +1,9 @@
+*.xpr 
+*.jou 
+*.log 
+*.wdb 
+*.bit 
+vivado/ 
+.srcs/*.ip_user_files/ 
+.DS_Store 
+Thumbs.db 
